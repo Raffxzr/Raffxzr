@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 136" width="840" height="136" role="img" aria-labelledby="title-compact desc-compact">
+  <title id="title-compact">Raff (@Raffxzr) - Compact Header</title>
+  <desc id="desc-compact">Crimson Moon compact header for Raff: Android kernels, root modules, and Linux tooling.</desc>
+  <rect x="0.5" y="0.5" width="839" height="135" rx="10" fill="#0b0b0d" stroke="#27272a" stroke-width="1"/>
+  <rect x="26" y="26" width="3" height="84" rx="1.5" fill="#ef4454"/>
+
+  <text x="46" y="60" fill="#f4f4f6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.02em">Raff<tspan dx="10" dy="-1" fill="#a1a1aa" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="400" letter-spacing="0">@Raffxzr</tspan></text>
+  <text x="46" y="92" fill="#c4c4cc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Android kernels, root modules, and Linux tooling.</text>
+
+  <g transform="translate(0, 0)">
+    <circle cx="768" cy="68" r="38" fill="none" stroke="#27272a" stroke-width="1"/>
+    <path d="M 733 50 A 38 38 0 0 1 789 36" fill="none" stroke="#52525b" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 776.2 45.5 A 24 24 0 1 0 790.5 76.2 A 18.7 18.7 0 0 1 776.2 45.5 Z" fill="#ef4454"/>
+    <circle cx="788" cy="51" r="2" fill="#f4f4f6"/>
+  </g>
+</svg>
