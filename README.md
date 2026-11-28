@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/header-compact.svg" alt="Raff (@Raffxzr) - Android kernels, root modules, and Linux tooling" width="840" height="136" />
+  <img src="./assets/header-compact.svg" alt="Raff (@Raffxzr) - Networking, cybersecurity, and Linux tinkering" width="840" height="136" />
 </p>
 
-Working on custom Android kernels, root modules, Linux automation, networking, and security basics on Arch Linux.
+Just messing around with Arch Linux, networking, security tools, and Android tweaks whenever I feel like it.
 
 ### Projects
 
