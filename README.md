@@ -22,9 +22,22 @@ Working on custom Android kernels, root modules, Linux automation, networking, a
   <img src="https://img.shields.io/badge/SQLite-16161a?style=flat-square&logo=sqlite&logoColor=e4e4e7" alt="SQLite" height="22" />
   <img src="https://img.shields.io/badge/Linux-16161a?style=flat-square&logo=linux&logoColor=e4e4e7" alt="Linux" height="22" />
   <img src="https://img.shields.io/badge/Arch_Linux-16161a?style=flat-square&logo=archlinux&logoColor=e4e4e7" alt="Arch Linux" height="22" />
+</p>
+
+<p align="left">
   <img src="https://img.shields.io/badge/Cisco-16161a?style=flat-square&logo=cisco&logoColor=e4e4e7" alt="Cisco" height="22" />
   <img src="https://img.shields.io/badge/MikroTik-16161a?style=flat-square&logo=mikrotik&logoColor=e4e4e7" alt="MikroTik" height="22" />
+  <img src="https://img.shields.io/badge/Wireshark-16161a?style=flat-square&logo=wireshark&logoColor=e4e4e7" alt="Wireshark" height="22" />
+  <img src="https://img.shields.io/badge/OpenVPN-16161a?style=flat-square&logo=openvpn&logoColor=e4e4e7" alt="OpenVPN" height="22" />
+  <img src="https://img.shields.io/badge/WireGuard-16161a?style=flat-square&logo=wireguard&logoColor=e4e4e7" alt="WireGuard" height="22" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Nmap-16161a?style=flat-square" alt="Nmap" height="22" />
   <img src="https://img.shields.io/badge/John%20the%20Ripper-16161a?style=flat-square" alt="John the Ripper" height="22" />
+  <img src="https://img.shields.io/badge/Hashcat-16161a?style=flat-square&logo=hashcat&logoColor=e4e4e7" alt="Hashcat" height="22" />
+  <img src="https://img.shields.io/badge/Burp_Suite-16161a?style=flat-square&logo=burpsuite&logoColor=e4e4e7" alt="Burp Suite" height="22" />
+  <img src="https://img.shields.io/badge/Metasploit-16161a?style=flat-square&logo=metasploit&logoColor=e4e4e7" alt="Metasploit" height="22" />
 </p>
 
 ### GitHub Activity
