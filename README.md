@@ -49,4 +49,7 @@ Just messing around with Arch Linux, networking, security tools, and Android twe
 
 ---
 
-[GitHub](https://github.com/Raffxzr) · [Telegram](https://t.me/Raffxzr)
+<p align="center">
+  <a href="https://github.com/Raffxzr"><img src="https://img.shields.io/badge/GitHub-Raffxzr-16161a?style=flat-square&logo=github&logoColor=e4e4e7&labelColor=0b0b0d" alt="GitHub (@Raffxzr)" height="24" /></a>
+  <a href="https://t.me/Raffxzr"><img src="https://img.shields.io/badge/Telegram-@Raffxzr-16161a?style=flat-square&logo=telegram&logoColor=e4e4e7&labelColor=0b0b0d" alt="Telegram (@Raffxzr)" height="24" /></a>
+</p>
