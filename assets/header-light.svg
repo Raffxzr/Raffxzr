@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 128" width="840" height="128" role="img" aria-labelledby="title-light desc-light">
+  <title id="title-light">Raff (@Raffxzr) - Monochrome Graphite Header (Light)</title>
+  <desc id="desc-light">Monochrome Graphite light header for Raff: networking, cybersecurity, and Linux tinkering.</desc>
+  <rect x="0.5" y="0.5" width="839" height="127" rx="8" fill="#f7f8fa" stroke="#d8dde4" stroke-width="1"/>
+
+  <text x="36" y="56" fill="#14171c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.025em">Raff<tspan dx="10" dy="-1" fill="#57606a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400" letter-spacing="0">@Raffxzr</tspan></text>
+  <text x="36" y="88" fill="#4b5260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400">Networking, cybersecurity, and Linux tinkering.</text>
+
+  <g aria-hidden="true">
+    <!-- Row 0 -->
+    <circle cx="756" cy="34" r="2.4" fill="#181b20"/>
+    <circle cx="766" cy="34" r="2.4" fill="#181b20"/>
+    <circle cx="776" cy="34" r="2.4" fill="#181b20"/>
+    <circle cx="786" cy="34" r="2.4" fill="#181b20"/>
+    <circle cx="796" cy="34" r="1.35" fill="#cfd6df"/>
+    <!-- Row 1 -->
+    <circle cx="756" cy="44" r="2.4" fill="#181b20"/>
+    <circle cx="766" cy="44" r="1.35" fill="#cfd6df"/>
+    <circle cx="776" cy="44" r="1.35" fill="#cfd6df"/>
+    <circle cx="786" cy="44" r="1.35" fill="#cfd6df"/>
+    <circle cx="796" cy="44" r="2.4" fill="#181b20"/>
+    <!-- Row 2 -->
+    <circle cx="756" cy="54" r="2.4" fill="#181b20"/>
+    <circle cx="766" cy="54" r="1.35" fill="#cfd6df"/>
+    <circle cx="776" cy="54" r="1.35" fill="#cfd6df"/>
+    <circle cx="786" cy="54" r="1.35" fill="#cfd6df"/>
+    <circle cx="796" cy="54" r="2.4" fill="#181b20"/>
+    <!-- Row 3 -->
+    <circle cx="756" cy="64" r="2.4" fill="#181b20"/>
+    <circle cx="766" cy="64" r="2.4" fill="#181b20"/>
+    <circle cx="776" cy="64" r="2.4" fill="#181b20"/>
+    <circle cx="786" cy="64" r="2.4" fill="#181b20"/>
+    <circle cx="796" cy="64" r="1.35" fill="#cfd6df"/>
+    <!-- Row 4 -->
+    <circle cx="756" cy="74" r="2.4" fill="#181b20"/>
+    <circle cx="766" cy="74" r="1.35" fill="#cfd6df"/>
+    <circle cx="776" cy="74" r="2.4" fill="#181b20"/>
+    <circle cx="786" cy="74" r="1.35" fill="#cfd6df"/>
+    <circle cx="796" cy="74" r="1.35" fill="#cfd6df"/>
+    <!-- Row 5 -->
+    <circle cx="756" cy="84" r="2.4" fill="#181b20"/>
+    <circle cx="766" cy="84" r="1.35" fill="#cfd6df"/>
+    <circle cx="776" cy="84" r="1.35" fill="#cfd6df"/>
+    <circle cx="786" cy="84" r="2.4" fill="#181b20"/>
+    <circle cx="796" cy="84" r="1.35" fill="#cfd6df"/>
+    <!-- Row 6 -->
+    <circle cx="756" cy="94" r="2.4" fill="#181b20"/>
+    <circle cx="766" cy="94" r="1.35" fill="#cfd6df"/>
+    <circle cx="776" cy="94" r="1.35" fill="#cfd6df"/>
+    <circle cx="786" cy="94" r="1.35" fill="#cfd6df"/>
+    <circle cx="796" cy="94" r="2.4" fill="#181b20"/>
+  </g>
+</svg>
