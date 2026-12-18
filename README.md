@@ -12,7 +12,7 @@ Just messing around with Arch Linux, networking, security tools, and Android twe
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[DarkniusX](https://github.com/Raffxzr/DarkniusX)** | `C / Shell` | Universal GKI Linux 5.10 (`android12-5.10`) kernel with SUSFS, NTSYNC, and KernelSU Next variants. |
+| **[DarkniusX](https://github.com/Raffxzr/DarkniusX)** | `Kotlin / Rust` | All-In-One Android performance & maintenance module, based on AZenith. |
 | **[DarkniusXOptimizer](https://github.com/Raffxzr/DarkniusXOptimizer)** | `Shell / WebUI` | Maintenance and optimization module for Magisk, KernelSU, and APatch. |
 | **[modulize](https://github.com/Raffxzr/modulize)** | `Shell` | CLI to scaffold release-ready Magisk, KernelSU, and APatch modules. |
 | **[Web-Presensi-Siswa](https://github.com/Raffxzr/Web-Presensi-Siswa)** | `Flask / SQLite` | Attendance web app with role-based access, GPS check, and CSV/Excel exports. |
