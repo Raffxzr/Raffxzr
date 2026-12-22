@@ -48,14 +48,14 @@ Just messing around with Arch Linux, networking, security tools, and Android twe
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Raffxzr&show_icons=true&hide_border=false&border_radius=8&card_width=446&bg_color=111317&title_color=f4f4f6&icon_color=9ea4b0&text_color=c9cdd6&border_color=262a31&ring_color=e4e4e7&rank_icon=github" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=Raffxzr&show_icons=true&hide_border=false&border_radius=8&card_width=446&bg_color=f7f8fa&title_color=14171c&icon_color=4b5260&text_color=2f3540&border_color=d8dde4&ring_color=181b20&rank_icon=github" />
-    <img width="53%" src="https://github-readme-stats.shion.dev/api?username=Raffxzr&show_icons=true&hide_border=false&border_radius=8&card_width=446&bg_color=111317&title_color=f4f4f6&icon_color=9ea4b0&text_color=c9cdd6&border_color=262a31&ring_color=e4e4e7&rank_icon=github" alt="Raff's GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Raffxzr&show_icons=true&hide_border=false&border_radius=8&card_width=446&bg_color=111317&title_color=f4f4f6&icon_color=9ea4b0&text_color=c9cdd6&border_color=262a31&ring_color=e4e4e7&rank_icon=github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Raffxzr&show_icons=true&hide_border=false&border_radius=8&card_width=446&bg_color=f7f8fa&title_color=14171c&icon_color=4b5260&text_color=2f3540&border_color=d8dde4&ring_color=181b20&rank_icon=github" />
+    <img width="53%" src="https://github-readme-stats.vercel.app/api?username=Raffxzr&show_icons=true&hide_border=false&border_radius=8&card_width=446&bg_color=111317&title_color=f4f4f6&icon_color=9ea4b0&text_color=c9cdd6&border_color=262a31&ring_color=e4e4e7&rank_icon=github" alt="Raff's GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Raffxzr&layout=compact&langs_count=8&card_width=377&hide_border=false&border_radius=8&bg_color=111317&title_color=f4f4f6&text_color=c9cdd6&border_color=262a31" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Raffxzr&layout=compact&langs_count=8&card_width=377&hide_border=false&border_radius=8&bg_color=f7f8fa&title_color=14171c&text_color=2f3540&border_color=d8dde4" />
-    <img width="46%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Raffxzr&layout=compact&langs_count=8&card_width=377&hide_border=false&border_radius=8&bg_color=111317&title_color=f4f4f6&text_color=c9cdd6&border_color=262a31" alt="Raff's top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Raffxzr&layout=compact&langs_count=8&card_width=377&hide_border=false&border_radius=8&bg_color=111317&title_color=f4f4f6&text_color=c9cdd6&border_color=262a31" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Raffxzr&layout=compact&langs_count=8&card_width=377&hide_border=false&border_radius=8&bg_color=f7f8fa&title_color=14171c&text_color=2f3540&border_color=d8dde4" />
+    <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raffxzr&layout=compact&langs_count=8&card_width=377&hide_border=false&border_radius=8&bg_color=111317&title_color=f4f4f6&text_color=c9cdd6&border_color=262a31" alt="Raff's top languages" />
   </picture>
 </p>
 
